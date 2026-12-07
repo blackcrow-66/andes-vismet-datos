@@ -43,6 +43,7 @@ RAIN_STATIONS = [
     ("vismet_ramon_1_lluvia", "05730061-2", "Quebrada de Ramón 1", 1110, False),
     ("vismet_ramon_emos_lluvia", "05730008-6", "Quebrada de Ramón en recinto EMOS", 846, False),
     ("vismet_calan_lluvia", "05730012-4", "Cerro Calán", 848, False),
+    ("vismet_los_almendros_lluvia", "05722002-3", "Mapocho Los Almendros", 966, False),
     ("vismet_farellones_lluvia", "05720005-7", "Farellones", 2452, True),
     ("vismet_la_parva_lluvia", "05721019-2", "La Parva", 2703, True),
     ("vismet_termas_del_plomo_lluvia", "05703014-3", "Termas del Plomo", 3000, True),
