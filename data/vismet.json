@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07T05:30-03:00",
+ "generado": "2026-12-07T06:00-03:00",
  "fuente": "CR2 VisMet (vismet.cr2.cl), datos de la DGA",
  "estaciones": [
   {
@@ -8,7 +8,7 @@
    "nombre": "Quebrada de Ramón 1",
    "altitud_m": 1110,
    "tipo": "rain",
-   "ultima_medicion": "2026-12-07T05:00-03:00",
+   "ultima_medicion": "2026-12-07T06:00-03:00",
    "lluvia_ultima_hora_mm": 0.0,
    "lluvia_24h_mm": 0.0
   },
@@ -18,7 +18,7 @@
    "nombre": "Quebrada de Ramón en recinto EMOS",
    "altitud_m": 846,
    "tipo": "rain",
-   "ultima_medicion": "2026-12-07T05:30-03:00",
+   "ultima_medicion": "2026-12-07T06:00-03:00",
    "lluvia_ultima_hora_mm": 0.0,
    "lluvia_24h_mm": 0.0
   },
@@ -50,7 +50,7 @@
    "altitud_m": 2703,
    "tipo": "rain",
    "cordillera": true,
-   "ultima_medicion": "2026-12-07T05:00-03:00",
+   "ultima_medicion": "2026-12-07T06:00-03:00",
    "lluvia_ultima_hora_mm": 0.0,
    "lluvia_24h_mm": 0.0
   },
@@ -61,7 +61,7 @@
    "altitud_m": 3000,
    "tipo": "rain",
    "cordillera": true,
-   "ultima_medicion": "2026-12-07T05:30-03:00",
+   "ultima_medicion": "2026-12-07T06:00-03:00",
    "lluvia_ultima_hora_mm": 0.0,
    "lluvia_24h_mm": 0.0
   },
@@ -82,8 +82,8 @@
    "altitud_m": 2703,
    "tipo": "temp",
    "unidad": "°C",
-   "ultima_medicion": "2026-12-07T05:00-03:00",
-   "valor": 8.0
+   "ultima_medicion": "2026-12-07T06:00-03:00",
+   "valor": 7.8
   },
   {
    "id": "vismet_termas_del_plomo_temp",
