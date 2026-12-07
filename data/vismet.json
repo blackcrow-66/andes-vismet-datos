@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07T12:30-03:00",
+ "generado": "2026-12-07T13:00-03:00",
  "fuente": "CR2 VisMet (vismet.cr2.cl), datos de la DGA",
  "estaciones": [
   {
@@ -33,13 +33,23 @@
    "lluvia_24h_mm": 0.0
   },
   {
+   "id": "vismet_los_almendros_lluvia",
+   "codigo": "05722002-3",
+   "nombre": "Mapocho Los Almendros",
+   "altitud_m": 966,
+   "tipo": "rain",
+   "ultima_medicion": "2026-12-07T13:00-03:00",
+   "lluvia_ultima_hora_mm": 0.0,
+   "lluvia_24h_mm": 0.0
+  },
+  {
    "id": "vismet_farellones_lluvia",
    "codigo": "05720005-7",
    "nombre": "Farellones",
    "altitud_m": 2452,
    "tipo": "rain",
    "cordillera": true,
-   "ultima_medicion": "2026-12-07T12:30-03:00",
+   "ultima_medicion": "2026-12-07T13:00-03:00",
    "lluvia_ultima_hora_mm": 0.0,
    "lluvia_24h_mm": 0.0
   },
@@ -50,7 +60,7 @@
    "altitud_m": 2703,
    "tipo": "rain",
    "cordillera": true,
-   "ultima_medicion": "2026-12-07T12:30-03:00",
+   "ultima_medicion": "2026-12-07T13:00-03:00",
    "lluvia_ultima_hora_mm": 0.0,
    "lluvia_24h_mm": 0.0
   },
@@ -61,7 +71,7 @@
    "altitud_m": 3000,
    "tipo": "rain",
    "cordillera": true,
-   "ultima_medicion": "2026-12-07T12:30-03:00",
+   "ultima_medicion": "2026-12-07T13:00-03:00",
    "lluvia_ultima_hora_mm": 0.0,
    "lluvia_24h_mm": 0.0
   },
@@ -72,7 +82,7 @@
    "altitud_m": 2452,
    "tipo": "temp",
    "unidad": "°C",
-   "ultima_medicion": "2026-12-07T12:30-03:00",
+   "ultima_medicion": "2026-12-07T13:00-03:00",
    "valor": 14.1
   },
   {
@@ -82,8 +92,8 @@
    "altitud_m": 2703,
    "tipo": "temp",
    "unidad": "°C",
-   "ultima_medicion": "2026-12-07T12:30-03:00",
-   "valor": 12.5
+   "ultima_medicion": "2026-12-07T13:00-03:00",
+   "valor": 12.4
   },
   {
    "id": "vismet_termas_del_plomo_temp",
