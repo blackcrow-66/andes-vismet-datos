@@ -30,9 +30,10 @@ DGASAT agregó un reCAPTCHA; allí no se evade ningún CAPTCHA).
 
 ## Cómo funciona
 
-GitHub Actions ejecuta `collector/vismet_collect.py` (`.github/workflows/vismet.yml`, a los :17 y :47 de cada
-hora UTC; GitHub puede atrasarlo varios minutos) y guarda `data/vismet.json` con un commit si hubo cambios.
-Si VisMet no responde la ejecución queda en rojo y no se publica nada nuevo.
+GitHub Actions ejecuta `collector/vismet_collect.py` (`.github/workflows/vismet.yml`) y guarda `data/vismet.json`
+con un commit si hubo cambios. La ejecución la pide cada 30 minutos un servicio externo (cron-job.org) por la API
+de GitHub, porque el horario propio de GitHub Actions no se disparó nunca en este repositorio. Si VisMet no
+responde la ejecución queda en rojo y no se publica nada nuevo.
 
 VisMet ofrece un CSV público sin clave:
 
