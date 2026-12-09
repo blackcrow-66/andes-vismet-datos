@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T00:00-03:00",
+ "generado": "2026-12-09T00:30-03:00",
  "fuente": "CR2 VisMet (vismet.cr2.cl), datos de la DGA",
  "estaciones": [
   {
@@ -18,7 +18,7 @@
    "nombre": "Quebrada de Ramón en recinto EMOS",
    "altitud_m": 846,
    "tipo": "rain",
-   "ultima_medicion": "2026-12-09T00:00-03:00",
+   "ultima_medicion": "2026-12-09T00:30-03:00",
    "lluvia_ultima_hora_mm": 0.0,
    "lluvia_24h_mm": 0.0
   },
@@ -71,7 +71,7 @@
    "altitud_m": 3000,
    "tipo": "rain",
    "cordillera": true,
-   "ultima_medicion": "2026-12-09T00:00-03:00",
+   "ultima_medicion": "2026-12-09T00:30-03:00",
    "lluvia_ultima_hora_mm": 0.0,
    "lluvia_24h_mm": 0.0
   },
