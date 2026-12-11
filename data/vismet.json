@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T17:30-03:00",
+ "generado": "2026-12-11T18:00-03:00",
  "fuente": "CR2 VisMet (vismet.cr2.cl), datos de la DGA",
  "estaciones": [
   {
@@ -49,8 +49,8 @@
    "altitud_m": 2452,
    "tipo": "rain",
    "cordillera": true,
-   "ultima_medicion": "2026-12-11T17:30-03:00",
-   "lluvia_ultima_hora_mm": 0.6,
+   "ultima_medicion": "2026-12-11T18:00-03:00",
+   "lluvia_ultima_hora_mm": 0.2,
    "lluvia_24h_mm": 8.8
   },
   {
@@ -60,9 +60,9 @@
    "altitud_m": 2703,
    "tipo": "rain",
    "cordillera": true,
-   "ultima_medicion": "2026-12-11T17:30-03:00",
+   "ultima_medicion": "2026-12-11T18:00-03:00",
    "lluvia_ultima_hora_mm": 0.6,
-   "lluvia_24h_mm": 7.4
+   "lluvia_24h_mm": 6.8
   },
   {
    "id": "vismet_termas_del_plomo_lluvia",
@@ -71,7 +71,7 @@
    "altitud_m": 3000,
    "tipo": "rain",
    "cordillera": true,
-   "ultima_medicion": "2026-12-11T16:00-03:00",
+   "ultima_medicion": "2026-12-11T18:00-03:00",
    "lluvia_ultima_hora_mm": 0.0,
    "lluvia_24h_mm": 0.0
   },
@@ -82,7 +82,7 @@
    "altitud_m": 2452,
    "tipo": "temp",
    "unidad": "°C",
-   "ultima_medicion": "2026-12-11T17:30-03:00",
+   "ultima_medicion": "2026-12-11T18:00-03:00",
    "valor": 8.1
   },
   {
@@ -92,7 +92,7 @@
    "altitud_m": 2703,
    "tipo": "temp",
    "unidad": "°C",
-   "ultima_medicion": "2026-12-11T17:30-03:00",
+   "ultima_medicion": "2026-12-11T18:00-03:00",
    "valor": 6.8
   },
   {
