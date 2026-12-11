@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T15:00-03:00",
+ "generado": "2026-12-11T15:30-03:00",
  "fuente": "CR2 VisMet (vismet.cr2.cl), datos de la DGA",
  "estaciones": [
   {
@@ -28,9 +28,9 @@
    "nombre": "Cerro Calán",
    "altitud_m": 848,
    "tipo": "rain",
-   "ultima_medicion": "2026-12-11T14:00-03:00",
-   "lluvia_ultima_hora_mm": 1.5,
-   "lluvia_24h_mm": 2.0
+   "ultima_medicion": "2026-12-11T15:30-03:00",
+   "lluvia_ultima_hora_mm": 0.1,
+   "lluvia_24h_mm": 2.1
   },
   {
    "id": "vismet_los_almendros_lluvia",
@@ -49,9 +49,9 @@
    "altitud_m": 2452,
    "tipo": "rain",
    "cordillera": true,
-   "ultima_medicion": "2026-12-11T14:00-03:00",
-   "lluvia_ultima_hora_mm": 2.0,
-   "lluvia_24h_mm": 7.2
+   "ultima_medicion": "2026-12-11T15:30-03:00",
+   "lluvia_ultima_hora_mm": 1.0,
+   "lluvia_24h_mm": 8.4
   },
   {
    "id": "vismet_la_parva_lluvia",
@@ -82,8 +82,8 @@
    "altitud_m": 2452,
    "tipo": "temp",
    "unidad": "°C",
-   "ultima_medicion": "2026-12-11T14:00-03:00",
-   "valor": 5.1
+   "ultima_medicion": "2026-12-11T15:30-03:00",
+   "valor": 6.8
   },
   {
    "id": "vismet_la_parva_temp",
