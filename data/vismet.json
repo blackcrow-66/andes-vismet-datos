@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T20:00-03:00",
+ "generado": "2026-12-11T20:30-03:00",
  "fuente": "CR2 VisMet (vismet.cr2.cl), datos de la DGA",
  "estaciones": [
   {
@@ -49,7 +49,7 @@
    "altitud_m": 2452,
    "tipo": "rain",
    "cordillera": true,
-   "ultima_medicion": "2026-12-11T20:00-03:00",
+   "ultima_medicion": "2026-12-11T20:30-03:00",
    "lluvia_ultima_hora_mm": 0.0,
    "lluvia_24h_mm": 8.8
   },
@@ -60,7 +60,7 @@
    "altitud_m": 2703,
    "tipo": "rain",
    "cordillera": true,
-   "ultima_medicion": "2026-12-11T20:00-03:00",
+   "ultima_medicion": "2026-12-11T20:30-03:00",
    "lluvia_ultima_hora_mm": 0.0,
    "lluvia_24h_mm": 6.0
   },
@@ -71,7 +71,7 @@
    "altitud_m": 3000,
    "tipo": "rain",
    "cordillera": true,
-   "ultima_medicion": "2026-12-11T20:00-03:00",
+   "ultima_medicion": "2026-12-11T20:30-03:00",
    "lluvia_ultima_hora_mm": 0.0,
    "lluvia_24h_mm": 0.0
   },
@@ -82,8 +82,8 @@
    "altitud_m": 2452,
    "tipo": "temp",
    "unidad": "°C",
-   "ultima_medicion": "2026-12-11T20:00-03:00",
-   "valor": 8.2
+   "ultima_medicion": "2026-12-11T20:30-03:00",
+   "valor": 7.6
   },
   {
    "id": "vismet_la_parva_temp",
@@ -92,8 +92,8 @@
    "altitud_m": 2703,
    "tipo": "temp",
    "unidad": "°C",
-   "ultima_medicion": "2026-12-11T20:00-03:00",
-   "valor": 6.9
+   "ultima_medicion": "2026-12-11T20:30-03:00",
+   "valor": 6.4
   },
   {
    "id": "vismet_termas_del_plomo_temp",
