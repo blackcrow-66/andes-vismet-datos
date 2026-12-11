@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T12:30-03:00",
+ "generado": "2026-12-11T13:00-03:00",
  "fuente": "CR2 VisMet (vismet.cr2.cl), datos de la DGA",
  "estaciones": [
   {
@@ -8,7 +8,7 @@
    "nombre": "Quebrada de Ramón 1",
    "altitud_m": 1110,
    "tipo": "rain",
-   "ultima_medicion": "2026-12-11T12:30-03:00",
+   "ultima_medicion": "2026-12-11T13:00-03:00",
    "lluvia_ultima_hora_mm": 0.5,
    "lluvia_24h_mm": 0.5
   },
@@ -18,7 +18,7 @@
    "nombre": "Quebrada de Ramón en recinto EMOS",
    "altitud_m": 846,
    "tipo": "rain",
-   "ultima_medicion": "2026-12-11T12:30-03:00",
+   "ultima_medicion": "2026-12-11T13:00-03:00",
    "lluvia_ultima_hora_mm": 0.0,
    "lluvia_24h_mm": 0.0
   },
@@ -28,7 +28,7 @@
    "nombre": "Cerro Calán",
    "altitud_m": 848,
    "tipo": "rain",
-   "ultima_medicion": "2026-12-11T12:30-03:00",
+   "ultima_medicion": "2026-12-11T13:00-03:00",
    "lluvia_ultima_hora_mm": 0.5,
    "lluvia_24h_mm": 0.5
   },
@@ -38,9 +38,9 @@
    "nombre": "Mapocho Los Almendros",
    "altitud_m": 966,
    "tipo": "rain",
-   "ultima_medicion": "2026-12-11T11:00-03:00",
-   "lluvia_ultima_hora_mm": 0.0,
-   "lluvia_24h_mm": 0.0
+   "ultima_medicion": "2026-12-11T13:00-03:00",
+   "lluvia_ultima_hora_mm": 0.1,
+   "lluvia_24h_mm": 0.1
   },
   {
    "id": "vismet_farellones_lluvia",
@@ -49,9 +49,9 @@
    "altitud_m": 2452,
    "tipo": "rain",
    "cordillera": true,
-   "ultima_medicion": "2026-12-11T12:00-03:00",
-   "lluvia_ultima_hora_mm": 0.0,
-   "lluvia_24h_mm": 1.6
+   "ultima_medicion": "2026-12-11T13:00-03:00",
+   "lluvia_ultima_hora_mm": 4.8,
+   "lluvia_24h_mm": 6.4
   },
   {
    "id": "vismet_la_parva_lluvia",
@@ -60,9 +60,9 @@
    "altitud_m": 2703,
    "tipo": "rain",
    "cordillera": true,
-   "ultima_medicion": "2026-12-11T12:30-03:00",
-   "lluvia_ultima_hora_mm": 0.0,
-   "lluvia_24h_mm": 4.4
+   "ultima_medicion": "2026-12-11T13:00-03:00",
+   "lluvia_ultima_hora_mm": 2.8,
+   "lluvia_24h_mm": 7.2
   },
   {
    "id": "vismet_termas_del_plomo_lluvia",
@@ -71,7 +71,7 @@
    "altitud_m": 3000,
    "tipo": "rain",
    "cordillera": true,
-   "ultima_medicion": "2026-12-11T12:30-03:00",
+   "ultima_medicion": "2026-12-11T13:00-03:00",
    "lluvia_ultima_hora_mm": 0.0,
    "lluvia_24h_mm": 0.0
   },
@@ -82,8 +82,8 @@
    "altitud_m": 2452,
    "tipo": "temp",
    "unidad": "°C",
-   "ultima_medicion": "2026-12-11T12:00-03:00",
-   "valor": 7.3
+   "ultima_medicion": "2026-12-11T13:00-03:00",
+   "valor": 5.2
   },
   {
    "id": "vismet_la_parva_temp",
@@ -92,8 +92,8 @@
    "altitud_m": 2703,
    "tipo": "temp",
    "unidad": "°C",
-   "ultima_medicion": "2026-12-11T12:30-03:00",
-   "valor": 5.1
+   "ultima_medicion": "2026-12-11T13:00-03:00",
+   "valor": 3.3
   },
   {
    "id": "vismet_termas_del_plomo_temp",
