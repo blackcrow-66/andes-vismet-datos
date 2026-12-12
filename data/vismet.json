@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-12T03:30-03:00",
+ "generado": "2026-12-12T04:00-03:00",
  "fuente": "CR2 VisMet (vismet.cr2.cl), datos de la DGA",
  "estaciones": [
   {
@@ -8,9 +8,9 @@
    "nombre": "Quebrada de Ramón 1",
    "altitud_m": 1110,
    "tipo": "rain",
-   "ultima_medicion": "2026-12-12T03:00-03:00",
-   "lluvia_ultima_hora_mm": 0.3,
-   "lluvia_24h_mm": 6.0
+   "ultima_medicion": "2026-12-12T04:00-03:00",
+   "lluvia_ultima_hora_mm": 0.0,
+   "lluvia_24h_mm": 5.9
   },
   {
    "id": "vismet_ramon_emos_lluvia",
@@ -18,7 +18,7 @@
    "nombre": "Quebrada de Ramón en recinto EMOS",
    "altitud_m": 846,
    "tipo": "rain",
-   "ultima_medicion": "2026-12-12T03:30-03:00",
+   "ultima_medicion": "2026-12-12T04:00-03:00",
    "lluvia_ultima_hora_mm": 0.0,
    "lluvia_24h_mm": 0.0
   },
@@ -38,8 +38,8 @@
    "nombre": "Mapocho Los Almendros",
    "altitud_m": 966,
    "tipo": "rain",
-   "ultima_medicion": "2026-12-12T03:30-03:00",
-   "lluvia_ultima_hora_mm": 0.4,
+   "ultima_medicion": "2026-12-12T04:00-03:00",
+   "lluvia_ultima_hora_mm": 0.0,
    "lluvia_24h_mm": 10.7
   },
   {
@@ -49,8 +49,8 @@
    "altitud_m": 2452,
    "tipo": "rain",
    "cordillera": true,
-   "ultima_medicion": "2026-12-12T03:30-03:00",
-   "lluvia_ultima_hora_mm": 2.8,
+   "ultima_medicion": "2026-12-12T04:00-03:00",
+   "lluvia_ultima_hora_mm": 0.0,
    "lluvia_24h_mm": 36.2
   },
   {
@@ -60,7 +60,7 @@
    "altitud_m": 2703,
    "tipo": "rain",
    "cordillera": true,
-   "ultima_medicion": "2026-12-12T03:30-03:00",
+   "ultima_medicion": "2026-12-12T04:00-03:00",
    "lluvia_ultima_hora_mm": 2.8,
    "lluvia_24h_mm": 21.4
   },
@@ -82,7 +82,7 @@
    "altitud_m": 2452,
    "tipo": "temp",
    "unidad": "°C",
-   "ultima_medicion": "2026-12-12T03:30-03:00",
+   "ultima_medicion": "2026-12-12T04:00-03:00",
    "valor": 4.7
   },
   {
@@ -92,7 +92,7 @@
    "altitud_m": 2703,
    "tipo": "temp",
    "unidad": "°C",
-   "ultima_medicion": "2026-12-12T03:30-03:00",
+   "ultima_medicion": "2026-12-12T04:00-03:00",
    "valor": 3.5
   },
   {
