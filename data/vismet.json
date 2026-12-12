@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-12T08:00-03:00",
+ "generado": "2026-12-12T08:30-03:00",
  "fuente": "CR2 VisMet (vismet.cr2.cl), datos de la DGA",
  "estaciones": [
   {
@@ -8,7 +8,7 @@
    "nombre": "Quebrada de Ramón 1",
    "altitud_m": 1110,
    "tipo": "rain",
-   "ultima_medicion": "2026-12-12T08:00-03:00",
+   "ultima_medicion": "2026-12-12T08:30-03:00",
    "lluvia_ultima_hora_mm": 0.1,
    "lluvia_24h_mm": 6.0
   },
@@ -28,7 +28,7 @@
    "nombre": "Cerro Calán",
    "altitud_m": 848,
    "tipo": "rain",
-   "ultima_medicion": "2026-12-12T08:00-03:00",
+   "ultima_medicion": "2026-12-12T08:30-03:00",
    "lluvia_ultima_hora_mm": 0.3,
    "lluvia_24h_mm": 8.6
   },
