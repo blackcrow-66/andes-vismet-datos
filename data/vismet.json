@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-12T11:30-03:00",
+ "generado": "2026-12-12T12:00-03:00",
  "fuente": "CR2 VisMet (vismet.cr2.cl), datos de la DGA",
  "estaciones": [
   {
@@ -8,9 +8,9 @@
    "nombre": "Quebrada de Ramón 1",
    "altitud_m": 1110,
    "tipo": "rain",
-   "ultima_medicion": "2026-12-12T11:00-03:00",
+   "ultima_medicion": "2026-12-12T12:00-03:00",
    "lluvia_ultima_hora_mm": 0.0,
-   "lluvia_24h_mm": 6.0
+   "lluvia_24h_mm": 5.5
   },
   {
    "id": "vismet_ramon_emos_lluvia",
@@ -18,7 +18,7 @@
    "nombre": "Quebrada de Ramón en recinto EMOS",
    "altitud_m": 846,
    "tipo": "rain",
-   "ultima_medicion": "2026-12-12T11:00-03:00",
+   "ultima_medicion": "2026-12-12T12:00-03:00",
    "lluvia_ultima_hora_mm": 0.0,
    "lluvia_24h_mm": 0.0
   },
@@ -28,9 +28,9 @@
    "nombre": "Cerro Calán",
    "altitud_m": 848,
    "tipo": "rain",
-   "ultima_medicion": "2026-12-12T11:30-03:00",
+   "ultima_medicion": "2026-12-12T12:00-03:00",
    "lluvia_ultima_hora_mm": 0.0,
-   "lluvia_24h_mm": 8.6
+   "lluvia_24h_mm": 8.1
   },
   {
    "id": "vismet_los_almendros_lluvia",
@@ -38,9 +38,9 @@
    "nombre": "Mapocho Los Almendros",
    "altitud_m": 966,
    "tipo": "rain",
-   "ultima_medicion": "2026-12-12T11:00-03:00",
+   "ultima_medicion": "2026-12-12T12:00-03:00",
    "lluvia_ultima_hora_mm": 0.0,
-   "lluvia_24h_mm": 10.8
+   "lluvia_24h_mm": 10.7
   },
   {
    "id": "vismet_farellones_lluvia",
@@ -60,7 +60,7 @@
    "altitud_m": 2703,
    "tipo": "rain",
    "cordillera": true,
-   "ultima_medicion": "2026-12-12T11:30-03:00",
+   "ultima_medicion": "2026-12-12T12:00-03:00",
    "lluvia_ultima_hora_mm": 0.0,
    "lluvia_24h_mm": 21.8
   },
@@ -92,7 +92,7 @@
    "altitud_m": 2703,
    "tipo": "temp",
    "unidad": "°C",
-   "ultima_medicion": "2026-12-12T11:30-03:00",
+   "ultima_medicion": "2026-12-12T12:00-03:00",
    "valor": 5.8
   },
   {
