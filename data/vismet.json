@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-13T15:30-03:00",
+ "generado": "2026-12-13T16:00-03:00",
  "fuente": "CR2 VisMet (vismet.cr2.cl), datos de la DGA",
  "estaciones": [
   {
@@ -8,9 +8,9 @@
    "nombre": "Quebrada de Ramón 1",
    "altitud_m": 1110,
    "tipo": "rain",
-   "ultima_medicion": "2026-12-13T15:30-03:00",
+   "ultima_medicion": "2026-12-13T16:00-03:00",
    "lluvia_ultima_hora_mm": 0.1,
-   "lluvia_24h_mm": 4.7
+   "lluvia_24h_mm": 1.9
   },
   {
    "id": "vismet_ramon_emos_lluvia",
@@ -18,7 +18,7 @@
    "nombre": "Quebrada de Ramón en recinto EMOS",
    "altitud_m": 846,
    "tipo": "rain",
-   "ultima_medicion": "2026-12-13T15:00-03:00",
+   "ultima_medicion": "2026-12-13T16:00-03:00",
    "lluvia_ultima_hora_mm": 0.0,
    "lluvia_24h_mm": 0.0
   },
@@ -28,9 +28,9 @@
    "nombre": "Cerro Calán",
    "altitud_m": 848,
    "tipo": "rain",
-   "ultima_medicion": "2026-12-13T15:30-03:00",
+   "ultima_medicion": "2026-12-13T16:00-03:00",
    "lluvia_ultima_hora_mm": 0.6,
-   "lluvia_24h_mm": 3.3
+   "lluvia_24h_mm": 1.3
   },
   {
    "id": "vismet_los_almendros_lluvia",
@@ -38,9 +38,9 @@
    "nombre": "Mapocho Los Almendros",
    "altitud_m": 966,
    "tipo": "rain",
-   "ultima_medicion": "2026-12-13T15:30-03:00",
+   "ultima_medicion": "2026-12-13T16:00-03:00",
    "lluvia_ultima_hora_mm": 0.5,
-   "lluvia_24h_mm": 8.2
+   "lluvia_24h_mm": 7.4
   },
   {
    "id": "vismet_farellones_lluvia",
@@ -49,7 +49,7 @@
    "altitud_m": 2452,
    "tipo": "rain",
    "cordillera": true,
-   "ultima_medicion": "2026-12-13T15:30-03:00",
+   "ultima_medicion": "2026-12-13T16:00-03:00",
    "lluvia_ultima_hora_mm": 1.6,
    "lluvia_24h_mm": 18.2
   },
@@ -60,9 +60,9 @@
    "altitud_m": 2703,
    "tipo": "rain",
    "cordillera": true,
-   "ultima_medicion": "2026-12-13T15:30-03:00",
-   "lluvia_ultima_hora_mm": 2.4,
-   "lluvia_24h_mm": 10.2
+   "ultima_medicion": "2026-12-13T16:00-03:00",
+   "lluvia_ultima_hora_mm": 2.2,
+   "lluvia_24h_mm": 12.4
   },
   {
    "id": "vismet_termas_del_plomo_lluvia",
@@ -82,7 +82,7 @@
    "altitud_m": 2452,
    "tipo": "temp",
    "unidad": "°C",
-   "ultima_medicion": "2026-12-13T15:30-03:00",
+   "ultima_medicion": "2026-12-13T16:00-03:00",
    "valor": 4.1
   },
   {
@@ -92,8 +92,8 @@
    "altitud_m": 2703,
    "tipo": "temp",
    "unidad": "°C",
-   "ultima_medicion": "2026-12-13T15:30-03:00",
-   "valor": 2.9
+   "ultima_medicion": "2026-12-13T16:00-03:00",
+   "valor": 3.1
   },
   {
    "id": "vismet_termas_del_plomo_temp",
