@@ -23,6 +23,7 @@ para que la app del teléfono baje un archivo pequeño en vez de consultar VisMe
 | `vismet_los_almendros_lluvia` | Mapocho Los Almendros, DGA 05722002-3 (966 m) | ídem |
 | `vismet_farellones_lluvia`, `vismet_la_parva_lluvia`, `vismet_termas_del_plomo_lluvia` | Farellones, La Parva, Termas del Plomo (`"cordillera": true`) | ídem |
 | `vismet_farellones_temp`, `vismet_la_parva_temp`, `vismet_termas_del_plomo_temp` | las mismas | temperatura (°C) |
+| `vismet_laguna_negra_temp` | Laguna Negra, DGA 05703009-7 (2.780 m) | ídem |
 
 El formato es el de `latest.json` del antiguo repositorio
 [andes-dga-datos](https://github.com/blackcrow-66/andes-dga-datos) (pausado desde el 6-dic-2026, cuando

@@ -52,6 +52,8 @@ TEMP_STATIONS = [
     ("vismet_farellones_temp", "05720005-7", "Farellones", 2452),
     ("vismet_la_parva_temp", "05721019-2", "La Parva", 2703),
     ("vismet_termas_del_plomo_temp", "05703014-3", "Termas del Plomo", 3000),
+    # Solo temperatura: en el CSV de lluvia sale sin valor (revisado el 30-dic-2026).
+    ("vismet_laguna_negra_temp", "05703009-7", "Laguna Negra", 2780),
 ]
 
 
